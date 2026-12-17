@@ -2316,7 +2316,23 @@ bottom: 0;
       height: calc(100vh - 20px) !important;
     }
 
-     .cowboy-copy {
+   <style>
+  @media (max-width: 600px) {
+    #secure-bath-assistant {
+      left: 10px !important;
+      right: 10px !important;
+      width: auto !important;
+      bottom: 10px !important;
+      height: calc(100vh - 20px) !important;
+    }
+
+    .cowboy-copy {
+      padding: 0 8px;
+      gap: 7px;
+    }
+  }
+
+  .cowboy-copy {
     width: 100%;
     margin: 8px auto 5px;
     padding: 0 12px;
@@ -2325,13 +2341,12 @@ bottom: 0;
     flex-direction: column;
     justify-content: center;
     gap: 8px;
-    color: #000000;
     background: #ffffff;
     box-sizing: border-box;
   }
 
   .cowboy-copy h3 {
-    color: #D6A83A;
+    color: #D6A83A !important;
     font-size: clamp(17px, 1.45vw, 22px);
     line-height: 1.2;
     font-weight: 900;
@@ -2339,7 +2354,7 @@ bottom: 0;
   }
 
   .cowboy-copy p {
-    color: #000000;
+    color: #000000 !important;
     font-size: clamp(13px, 1.05vw, 16px);
     line-height: 1.35;
     font-weight: 700;
@@ -2347,7 +2362,7 @@ bottom: 0;
   }
 
   .cowboy-punchline {
-    color: #D6A83A;
+    color: #D6A83A !important;
     font-size: clamp(15px, 1.2vw, 18px);
     line-height: 1.3;
     font-weight: 900;
@@ -2355,18 +2370,12 @@ bottom: 0;
   }
 
   .cowboy-punchline span {
-    color: #000000;
-    display: block;
-    font-size: 0.88em;
-    font-weight: 700;
-  }
-    color: #ffffff;
+    color: #000000 !important;
     display: block;
     font-size: 0.88em;
     font-weight: 700;
   }
 
-  /* DIVIDER BETWEEN VIDEO LINK AND COWBOY COPY */
   .cowboy-divider {
     width: 85%;
     height: 1px;
