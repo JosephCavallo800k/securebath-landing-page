@@ -1439,51 +1439,64 @@ footer{
       </div>
 
 
-      <!-- RIGHT: PRIMARY VIDEO -->
+   <!-- RIGHT: PRIMARY VIDEO -->
 
-      <div class="hero-card video-card">
+<div class="hero-card video-card">
 
-        <div class="video-frame">
-
-          <video
-            id="landing-video"
-            controls
-            playsinline
-            preload="metadata"
-            poster="person-bath-3.webp"
-          >
-            <source src="LandingMP4.mp4" type="video/mp4">
-            Your browser does not support video playback.
-          </video>
-
-        </div>
-        
-<div class="cowboy-copy">
-  <h3>Tired of 3-hour demos and the same old sales games from 1985?</h3>
-
-  <p>
-    Schedule one visit with us. Get 11 years of industry experience,
-    the inside scoop, and the secrets nobody else talks about—all in
-    one efficient visit.
-  </p>
-
-  <p>
-    We'll even show you what customers are saying years after buying
-    walk-in tubs they can no longer comfortably step into.
-  </p>
-
-  <p>
-    When we're done, you'll have the facts, know your options, and
-    have no reason to call anyone else.
-  </p>
-
-  <div class="cowboy-punchline">
-    Get a free shot of straight whiskey with every demo.
-    <span>(Just kidding. We're already a handful.)</span> 🤠
+  <div class="video-frame">
+    <video
+      id="landing-video"
+      controls
+      playsinline
+      preload="metadata"
+      poster="person-bath-3.webp"
+    >
+      <source src="LandingMP4.mp4" type="video/mp4">
+      Your browser does not support video playback.
+    </video>
   </div>
+
+  <!-- VIDEO CAPTION AND LINK -->
+  <div class="video-caption">
+    See why Secure Bath takes a different approach.
+  </div>
+
+  <a href="#" class="video-chat-link" id="video-chat-link">
+    CLICK HERE TO SEE IF WE CAN HELP →
+  </a>
+
+  <!-- DIVIDER -->
+  <div class="cowboy-divider"></div>
+
+  <!-- COWBOY COPY -->
+  <div class="cowboy-copy">
+
+    <h3>Tired of 3-hour demos and the same old sales games from 1985?</h3>
+
+    <p>
+      Schedule one visit with us. Get 11 years of industry experience,
+      the inside scoop, and the secrets nobody else talks about—all in
+      one efficient visit.
+    </p>
+
+    <p>
+      We'll even show you what customers are saying years after buying
+      walk-in tubs they can no longer comfortably step into.
+    </p>
+
+    <p>
+      When we're done, you'll have the facts, know your options, and
+      have no reason to call anyone else.
+    </p>
+
+    <div class="cowboy-punchline">
+      Get a free shot of straight whiskey with every demo.
+      <span>(Just kidding. We're already a handful.)</span> 🤠
+    </div>
+
+  </div>
+
 </div>
-
-
              <div class="video-caption">
           See why Secure Bath takes a different approach.
         </div>
@@ -2350,6 +2363,14 @@ bottom: 0;
     display: block;
     font-size: 0.88em;
     font-weight: 700;
+  }
+
+  /* DIVIDER BETWEEN VIDEO LINK AND COWBOY COPY */
+  .cowboy-divider {
+    width: 85%;
+    height: 1px;
+    background: #D6A83A;
+    margin: 12px auto 8px;
   }
 </style>
 
